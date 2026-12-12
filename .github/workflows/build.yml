@@ -171,18 +171,13 @@ jobs:
 
           - os: ubuntu-22.04
             compiler: lfortran
+            version: 0.70
+            container: ghcr.io/lfortran/lfortran:v0.70.0
+
+          - os: ubuntu-22.04
+            compiler: lfortran
             version: 0.69
             container: ghcr.io/lfortran/lfortran:v0.69.0
-
-          - os: ubuntu-22.04
-            compiler: lfortran
-            version: 0.68
-            container: ghcr.io/lfortran/lfortran:v0.68.0
-
-          - os: ubuntu-22.04
-            compiler: lfortran
-            version: 0.67
-            container: ghcr.io/lfortran/lfortran:v0.67.0
 
           - os: ubuntu-22.04
             compiler: lfortran
