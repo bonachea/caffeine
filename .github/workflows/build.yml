@@ -136,7 +136,7 @@ jobs:
           - os: ubuntu-24.04
             compiler: flang
             version: 23
-            container: phhargrove/llvm-flang:23.1.0-latest
+            container: phhargrove/llvm-flang:23.1.8-latest
           - os: ubuntu-24.04
             compiler: flang
             version: 22
